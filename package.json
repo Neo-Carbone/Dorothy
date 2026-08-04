@@ -176,7 +176,7 @@
     "@types/uuid": "^9.0.8",
     "concurrently": "^9.1.0",
     "electron": "^33.2.0",
-    "electron-builder": "^25.1.8",
+    "electron-builder": "^26.15.3",
     "eslint": "^9",
     "eslint-config-next": "16.1.4",
     "sharp": "^0.34.5",
